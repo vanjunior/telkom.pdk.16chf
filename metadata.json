@@ -1,0 +1,5 @@
+{
+  "name": "Crypto Message Verifier",
+  "description": "An interactive web application to demonstrate message encryption, decryption, hashing, and verification processes using various cryptographic algorithms like AES, SHA-1, and SHA-256.",
+  "requestFramePermissions": []
+}
